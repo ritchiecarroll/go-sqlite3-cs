@@ -14,7 +14,8 @@
 
 Its sibling, [sqlite-cs](https://github.com/ritchiecarroll/sqlite-cs), converts modernc.org/sqlite, a pure-Go SQLite
 (C transpiled to Go). go-sqlite3 is the other way to reach SQLite from Go: it calls SQLite's own C code through cgo.
-Both repositories run the same demos and the same performance workload, so they compare directly.
+The two repositories share the in-memory demo and the design of the performance workload, so their results compare
+directly.
 
 ## Status
 
