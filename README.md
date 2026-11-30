@@ -26,7 +26,7 @@ The status below is measured, and it changes as the work moves. It is stated as 
 | C# build | **builds**, 0 errors, no stand-ins | **builds**, 0 errors, no stand-ins | **builds**, 0 errors, no stand-ins |
 | [go-sqlite3's own tests, converted](TESTS.md) | **match native** `go test`: 101 of 101 | do not run yet: a known Windows test-host issue in go2cs, being fixed | **match native** `go test`: 101 of 101, on arm64 and amd64 |
 
-These readings are taken on go2cs's master branch plus fixes queued for its next train, all newer than go2cs
+These readings are taken on go2cs's master branch plus fixes that ship in go2cs 1.26.11.2, all newer than go2cs
 1.26.11.1, with Go 1.26.11, the .NET 10
 SDK and github.com/mattn/go-sqlite3 v1.14.53. They are rewritten at go2cs 1.26.11.2, the release this repository will
 track, once it publishes.
@@ -37,8 +37,8 @@ calls through P/Invoke. Building that library needs a C compiler on the machine 
 is therefore SQLite's own, compiled from the source go-sqlite3 ships.
 
 Performance parity is not a goal of go2cs, nor of this proof (see the
-[FAQ](https://go2cs.net/FAQ.html#is-converted-code-slower-than-go)). Measured times will be in
-[PERFORMANCE.md](PERFORMANCE.md) after the 1.26.11.2 release.
+[FAQ](https://go2cs.net/FAQ.html#is-converted-code-slower-than-go)). Measured times will be published in a
+PERFORMANCE.md page after the 1.26.11.2 release.
 
 ## What is converted
 

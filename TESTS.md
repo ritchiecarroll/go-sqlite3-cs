@@ -2,8 +2,8 @@
 # Tests
 
 > [!NOTE]
-> **Draft.** The numbers below are measured on go2cs's master branch plus the fixes queued for its next train (the "walls" change),
-which are newer than any release. This page is
+> **Draft.** The numbers below are measured on go2cs's master branch plus fixes that ship in go2cs 1.26.11.2, which
+> are newer than any release. This page is
 > rewritten at go2cs 1.26.11.2 once that release publishes, and is a draft until then.
 
 This page tracks github.com/mattn/go-sqlite3's own Go tests, converted to C# and run. The package is converted with
@@ -16,9 +16,8 @@ runs real SQLite on both sides.
 
 ## linux/amd64
 
-<!-- Source: H 20261130T011318Z, COORD 20261130T011429Z (accepted). go2cs master f015f9e960 plus the walls seat
-     claude/h-cgo-testhost d76863e7b5 (train 22), measured on probe claude/h-probe-sqlite-master 85622f5ddd, os-matrix
-     run 46331503633: go2cs -cgo -tests -test-action all -test-timeout 15m over a WRITABLE copy of
+<!-- Source: go2cs master f015f9e960 plus commit d76863e7b5 (fixes that ship in 1.26.11.2), os-matrix run
+     46331503633: go2cs -cgo -tests -test-action all -test-timeout 15m over a WRITABLE copy of
      github.com/mattn/go-sqlite3@v1.14.53; go2cs_test_comparison.json reads status validated, matched true. -->
 
 | Package | Native `go test` | Converted, at master | Status |
@@ -35,9 +34,8 @@ file really exists. Over a writable copy of the module, both sides pass all 101.
 
 ## darwin
 
-<!-- Source: os-matrix run 46333524765 on probe claude/h-probe-sqlite-master 85622f5ddd (go2cs master f015f9e960 plus
-     the walls seat d76863e7b5), over a writable copy of the module; both darwin legs read status validated, matched
-     true, 101 go pass / go2cs pass. -->
+<!-- Source: os-matrix run 46333524765, go2cs master f015f9e960 plus commit d76863e7b5, over a writable copy of the
+     module; both darwin legs read status validated, matched true, 101 go pass / go2cs pass. -->
 
 | Package | Target | Native `go test` | Converted, at master | Status |
 |:--|:--|:--|:--|:--|
@@ -52,7 +50,7 @@ The conversion completes and the C# builds with 0 errors. The converted tests do
 stops before its first test on a known issue in how it copies a package's files into its run directory, which is being
 fixed. This page is updated when it runs.
 
-<!-- Source: os-matrix run 46333521631, same probe and base: conversion exit 0, build 0 errors, every converted verdict
-     empty; the host refused at start, "fixture escapes run root: backup.go" (the windows TestHost.CopyFixtures FINDING
-     of 20261129T230438Z, pre-existing on master, routed to P5). -->
+<!-- Source: os-matrix run 46333521631, the same go2cs base: conversion exit 0, build 0 errors, every converted
+     verdict empty; the test host stopped at start, "fixture escapes run root: backup.go", an issue already present
+     on go2cs master. -->
 <!-- /go-sqlite3-cs:tests -->
