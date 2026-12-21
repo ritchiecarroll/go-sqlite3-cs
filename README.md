@@ -27,19 +27,20 @@ The status below is measured, and it changes as the work moves. It is stated as 
 | C# build | **builds**, 0 errors, no stand-ins | **builds**, 0 errors, no stand-ins | **builds**, 0 errors, no stand-ins |
 | [go-sqlite3's own tests, converted](TESTS.md) | **match native** `go test`: 101 of 101 | do not run yet: a known Windows test-host issue in go2cs, being fixed | **match native** `go test`: 101 of 101, on arm64 and amd64 |
 
-These readings are taken on go2cs's master branch plus fixes that ship in go2cs 1.26.11.2, all newer than go2cs
-1.26.11.1, with Go 1.26.11, the .NET 10
-SDK and github.com/mattn/go-sqlite3 v1.14.53. They are rewritten at go2cs 1.26.11.2, the release this repository will
-track, once it publishes.
+These readings are taken on go2cs's master branch plus fixes that ship in go2cs 1.26.12.1, all newer than go2cs
+1.26.11.1, with Go 1.26.11, the .NET 10 SDK and github.com/mattn/go-sqlite3 v1.14.53. They are rewritten at go2cs
+1.26.12.1, the release this repository tracks, once it publishes.
 
 go-sqlite3 is a cgo package: its Go code calls SQLite's C code. go2cs converts the Go side to C#, and compiles the
 package's own C (the SQLite amalgamation it bundles and its C helpers) into a native library that the converted code
 calls through P/Invoke. Building that library needs a C compiler on the machine that converts. The SQLite code that runs
 is therefore SQLite's own, compiled from the source go-sqlite3 ships.
 
-Performance parity is not a goal of go2cs, nor of this proof (see the
-[FAQ](https://go2cs.net/FAQ.html#is-converted-code-slower-than-go)). Measured times will be published in a
-PERFORMANCE.md page after the 1.26.11.2 release.
+Performance parity is not a _current_ goal of go2cs, nor of this proof (see the
+[FAQ](https://go2cs.net/FAQ.html#is-converted-code-slower-than-go)). go2cs brings Go code to .NET with behavioral
+parity first, while keeping the converted code close to the Go it came from; performance passes come later. Expect
+the converted go-sqlite3 code to run slower in .NET than the native Go build. Measured times, and where the time goes,
+are in [PERFORMANCE.md](PERFORMANCE.md).
 
 ## What is converted
 
@@ -51,8 +52,8 @@ The Go standard library is not converted here: go2cs ships it already converted.
 
 ## Reproduce
 
-Requirements: Go 1.26.11, the .NET 10 SDK, a C compiler (`go env CC`), and the go2cs tool (`dotnet tool install -g
-go2cs`). These instructions are for go2cs 1.26.11.2, once it is released; earlier releases do not convert this package.
+Requirements: Go 1.26.12, the .NET 10 SDK, a C compiler (`go env CC`), and the go2cs tool 1.26.12.1 (`dotnet tool
+install -g go2cs`). Earlier go2cs releases do not convert this package.
 
 The demo opens an in-memory database through `database/sql`, creates a table, inserts three rows and queries them. It
 runs the same statements as sqlite-cs's demo. It is not part of github.com/mattn/go-sqlite3.
@@ -75,11 +76,11 @@ go2cs -cgo -recurse=nuget <demo> <out>
 transaction, an index, one aggregate over every row and 10,000 lookups through the index. It prints three result lines,
 and each phase's time to stderr. Convert, build and compare it the same way, with `demo/perf/` as `<demo>`.
 
-The converted C#, and exact build and run commands for it, are added after the 1.26.11.2 release.
+The converted C#, and exact build and run commands for it, are added after the 1.26.12.1 release.
 
 ## NuGet
 
-A NuGet package of the converted driver is **planned**, after go2cs 1.26.11.2, once the package
+A NuGet package of the converted driver is **planned**, after go2cs 1.26.12.1, once the package
 converts, builds and matches its tests on every target it ships for.
 
 ## Licenses
