@@ -1,6 +1,6 @@
 # Notices
 
-This repository will carry C# converted by go2cs from the Go module below. The converted code is a derivative of that
+This repository carries C# converted by go2cs from the Go module below. The converted code is a derivative of that
 module and of the SQLite source it bundles, and their notices apply to it. They are kept verbatim in
 [LICENSES/](LICENSES/), named `<module>--<file>`.
 

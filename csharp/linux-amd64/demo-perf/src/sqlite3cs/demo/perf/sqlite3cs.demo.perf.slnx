@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="sqlite3cs.demo.perf.csproj" DefaultStartup="true" />
+  </Folder>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.csproj" />
+  </Folder>
+</Solution>

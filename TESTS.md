@@ -1,11 +1,6 @@
 <!-- go-sqlite3-cs:tests -->
 # Tests
 
-> [!NOTE]
-> **Draft.** The numbers below are measured on go2cs's master branch plus fixes that ship in go2cs 1.26.11.2, which
-> are newer than any release. This page is
-> rewritten at go2cs 1.26.11.2 once that release publishes, and is a draft until then.
-
 This page tracks github.com/mattn/go-sqlite3's own Go tests, converted to C# and run. The package is converted with
 `go2cs -cgo -tests`, its test host is built and run, and its results are compared, test by test, with native `go test`
 on the same machine. A count is every result `go test` reports, tests and subtests together.
@@ -16,28 +11,24 @@ runs real SQLite on both sides.
 
 ## linux/amd64
 
-<!-- Source: go2cs master f015f9e960 plus commit d76863e7b5 (fixes that ship in 1.26.11.2), os-matrix run
-     46331503633: go2cs -cgo -tests -test-action all -test-timeout 15m over a WRITABLE copy of
-     github.com/mattn/go-sqlite3@v1.14.53; go2cs_test_comparison.json reads status validated, matched true. -->
-
-| Package | Native `go test` | Converted, at master | Status |
+| Package | Native `go test` | Converted | Status |
 |:--|:--|:--|:--|
-| `github.com/mattn/go-sqlite3` | 101 pass | 101 pass | **matches**: 101 of 101 |
+| `github.com/mattn/go-sqlite3` | 110 pass | 110 pass | **matches**: 110 of 110 |
 
-Measured with Go 1.26.11, the .NET 10 SDK, a Release build, and github.com/mattn/go-sqlite3 v1.14.53, on a hosted
-Ubuntu (x64) runner.
+Measured on 2026-12-23 with go2cs 1.26.12.1, Go 1.26.12, the .NET 10 SDK, a Release build, and
+github.com/mattn/go-sqlite3 v1.14.53, over a writable copy of the module. Seven benchmarks are not run.
 
 **One harness condition.** `go test` runs in the package's directory. Converted from Go's module cache, which is
 read-only, go itself fails `TestOpenNoCreate` and `TestOpenWithVFS`: each creates a database file in its working
 directory. The converted tests run in a writable directory of their own and pass, and `TestOpenNoCreate` checks that its
-file really exists. Over a writable copy of the module, both sides pass all 101.
+file really exists.
 
 ## darwin
 
 <!-- Source: os-matrix run 46333524765, go2cs master f015f9e960 plus commit d76863e7b5, over a writable copy of the
      module; both darwin legs read status validated, matched true, 101 go pass / go2cs pass. -->
 
-| Package | Target | Native `go test` | Converted, at master | Status |
+| Package | Target | Native `go test` | Converted, before the release | Status |
 |:--|:--|:--|:--|:--|
 | `github.com/mattn/go-sqlite3` | darwin/arm64 | 101 pass | 101 pass | **matches**: 101 of 101 |
 | `github.com/mattn/go-sqlite3` | darwin/amd64 | 101 pass | 101 pass | **matches**: 101 of 101 |
@@ -46,11 +37,10 @@ Measured on hosted macOS runners, with the same toolchain and module version as 
 
 ## windows/amd64
 
-The conversion completes and the C# builds with 0 errors. The converted tests do not run yet: go2cs's Windows test host
-stops before its first test on a known issue in how it copies a package's files into its run directory, which is being
-fixed. This page is updated when it runs.
+| Package | Native `go test` | Converted | Status |
+|:--|:--|:--|:--|
+| `github.com/mattn/go-sqlite3` | 110 pass | 110 pass | **matches**: 110 of 110 |
 
-<!-- Source: os-matrix run 46333521631, the same go2cs base: conversion exit 0, build 0 errors, every converted
-     verdict empty; the test host stopped at start, "fixture escapes run root: backup.go", an issue already present
-     on go2cs master. -->
+Measured at go2cs commit `6ff6fd60b1`, before the 1.26.12.1 release.
+
 <!-- /go-sqlite3-cs:tests -->
