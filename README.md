@@ -28,7 +28,7 @@ The status below is measured, and it changes as the work moves. It is stated as 
 | The demo and the 100,000-row workload, converted | output **byte-identical** to native Go | the workload's output **equals** native Go | not measured |
 | [go-sqlite3's own tests, converted](TESTS.md) | **match native** `go test`: 110 of 110 | **match native** `go test`: 110 of 110 | **match native** `go test`: 101 of 101, on arm64 and amd64 |
 
-The linux/amd64 readings were measured on 2026-12-23 with go2cs 1.26.12.1, Go 1.26.12, the .NET 10 SDK and
+The linux/amd64 readings were measured on 2026-12-25 with go2cs 1.26.12.1, Go 1.26.12, the .NET 10 SDK and
 github.com/mattn/go-sqlite3 v1.14.53. The windows/amd64 readings were measured at go2cs commit `6ff6fd60b1` and the
 darwin readings on an earlier go2cs commit, both before the release.
 
