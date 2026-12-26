@@ -15,7 +15,7 @@ runs real SQLite on both sides.
 |:--|:--|:--|:--|
 | `github.com/mattn/go-sqlite3` | 110 pass | 110 pass | **matches**: 110 of 110 |
 
-Measured on 2026-12-25 with go2cs 1.26.12.1, Go 1.26.12, the .NET 10 SDK, a Release build, and
+Measured on 2026-12-26 with go2cs 1.26.12.1 (commit `a6dc9887b8`, built from source), Go 1.26.12, the .NET 10 SDK, a Release build, and
 github.com/mattn/go-sqlite3 v1.14.53, over a writable copy of the module. Seven benchmarks are not run.
 
 **One harness condition.** `go test` runs in the package's directory. Converted from Go's module cache, which is

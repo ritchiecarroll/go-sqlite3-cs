@@ -1,7 +1,7 @@
-3c95b1976adb695a6b3bb443728b610df82059182ac0809f4ccfc5f1180e69b5  csharp/PROVENANCE.md
+ac525a48bf415f41bbd5aea3dabf33514fb37ad722176c5eb2dee240d9e3249e  csharp/PROVENANCE.md
 f13c46929699a03c52ef8857f4f6d7231eb4a3206d45acab9d510a0bd4c4ef31  csharp/linux-amd64/demo-perf/Directory.Build.props
 22941eb6b50ace81df2268f925f17902aa766f31c1e24ade036654d2ff5e038c  csharp/linux-amd64/demo-perf/Directory.Build.targets
-0cd42f39a01cbf5cebf6ab3a84268420524db56df6e48005710382095f4d78c5  csharp/linux-amd64/demo-perf/go2cs.modules.lock
+a00986902176961d28b9833554af11d5f69b94ae082db945d9777e5035b2958a  csharp/linux-amd64/demo-perf/go2cs.modules.lock
 53c3f452c4a36e176f3eddd4d82186ab05a5bcce1f29316f047b074bb6715711  csharp/linux-amd64/demo-perf/go2cs.nuget.lock
 afa48e5e64dc610298d80b010ae7a3450f61a79500a9f1d1697ff6dcbbfa1f72  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/LICENSE
 7005fcd24023b10ab5b4697d9f55ccd62d78ed35b062ab6bff8e4727c0e09e5d  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/backup.cs
@@ -20,7 +20,7 @@ dad575203a121392199721f9b9c9f449dae357ccee1fc192434b4c92aa36de50  csharp/linux-a
 20a30c66bfde39e2baf612e1c16e14be47de7b888ae11496c81a3298b4a258cd  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/convert.cs
 641f6f4b1c036bf89cfea1a47ab55d4333e2dd59479f74134cb3bf8490e8ea17  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/doc.cs
 c27b4103a7d644828befdb6a48cef6adf372c742c7a1bb2f96844265532d2d95  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/error.cs
-8fdccda8f060cde1181b6f50064df8841bde25de26294b6a9d623ec74729f9e1  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.csproj
+51fe78729361bd3854d3cb57d093ca76bc03aa921d1d24faf705e45db3387255  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.csproj
 5bb7aaa2ecac5362b3b9bd6e2f6ea53c81ac2d952ae5a15d0204487089dd62db  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.slnx
 0dfa7a7936850517c5977c47b4b89a4ed3233496d4975632a59c5d65a717fa43  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/go2cs.ico
 d8a53c235d48140cdd20f5f2858e6118d9b63ae6ec8576b6bdff2c001cd4375f  csharp/linux-amd64/demo-perf/pkg/github.com/mattn/go-sqlite3/go2cs.png
@@ -51,11 +51,11 @@ f9325451e387363df7eb40712d293152b3d65ca37ae247f82b4971d4526941cd  csharp/linux-a
 b1678f40305f3c2f3532bd24512a734646bb09b6d4f6df6581045bb6bffdf3cd  csharp/linux-amd64/demo-perf/src/sqlite3cs/demo/perf/main.cs
 259b4c6d148834ff30c846d394f6cc7d717a31bd78a4d52e009370f695e42b92  csharp/linux-amd64/demo-perf/src/sqlite3cs/demo/perf/package_info.cs
 d895d4599c92c1f56bd3ebf7e58269cf3c39ae248cae7b5ba6a206e36626c282  csharp/linux-amd64/demo-perf/src/sqlite3cs/demo/perf/package_init.cs
-29596789c1a34938a3aa64eac70a79b51e7795bf1f3e35998cc5d7f71a43811e  csharp/linux-amd64/demo-perf/src/sqlite3cs/demo/perf/sqlite3cs.demo.perf.csproj
+5848a5e740fd23d56b3d3736ac8311a912dada5ac707f9aa3dacfa5a417065f4  csharp/linux-amd64/demo-perf/src/sqlite3cs/demo/perf/sqlite3cs.demo.perf.csproj
 c97f8a091e7c68c00328a61d8ff5a1cf74a2827a4aa1eeddf22e4900c36d3866  csharp/linux-amd64/demo-perf/src/sqlite3cs/demo/perf/sqlite3cs.demo.perf.slnx
 f13c46929699a03c52ef8857f4f6d7231eb4a3206d45acab9d510a0bd4c4ef31  csharp/linux-amd64/demo/Directory.Build.props
 22941eb6b50ace81df2268f925f17902aa766f31c1e24ade036654d2ff5e038c  csharp/linux-amd64/demo/Directory.Build.targets
-0cd42f39a01cbf5cebf6ab3a84268420524db56df6e48005710382095f4d78c5  csharp/linux-amd64/demo/go2cs.modules.lock
+a00986902176961d28b9833554af11d5f69b94ae082db945d9777e5035b2958a  csharp/linux-amd64/demo/go2cs.modules.lock
 53c3f452c4a36e176f3eddd4d82186ab05a5bcce1f29316f047b074bb6715711  csharp/linux-amd64/demo/go2cs.nuget.lock
 afa48e5e64dc610298d80b010ae7a3450f61a79500a9f1d1697ff6dcbbfa1f72  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/LICENSE
 7005fcd24023b10ab5b4697d9f55ccd62d78ed35b062ab6bff8e4727c0e09e5d  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/backup.cs
@@ -74,7 +74,7 @@ dad575203a121392199721f9b9c9f449dae357ccee1fc192434b4c92aa36de50  csharp/linux-a
 20a30c66bfde39e2baf612e1c16e14be47de7b888ae11496c81a3298b4a258cd  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/convert.cs
 641f6f4b1c036bf89cfea1a47ab55d4333e2dd59479f74134cb3bf8490e8ea17  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/doc.cs
 c27b4103a7d644828befdb6a48cef6adf372c742c7a1bb2f96844265532d2d95  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/error.cs
-8fdccda8f060cde1181b6f50064df8841bde25de26294b6a9d623ec74729f9e1  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.csproj
+51fe78729361bd3854d3cb57d093ca76bc03aa921d1d24faf705e45db3387255  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.csproj
 5bb7aaa2ecac5362b3b9bd6e2f6ea53c81ac2d952ae5a15d0204487089dd62db  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/github.com.mattn.go-sqlite3.slnx
 0dfa7a7936850517c5977c47b4b89a4ed3233496d4975632a59c5d65a717fa43  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/go2cs.ico
 d8a53c235d48140cdd20f5f2858e6118d9b63ae6ec8576b6bdff2c001cd4375f  csharp/linux-amd64/demo/pkg/github.com/mattn/go-sqlite3/go2cs.png
@@ -105,5 +105,5 @@ f9325451e387363df7eb40712d293152b3d65ca37ae247f82b4971d4526941cd  csharp/linux-a
 8def354db7136801c29f3e61be2d8d78e7589fc558dfe1b53c4524084f37a7d9  csharp/linux-amd64/demo/src/sqlite3cs/demo/main.cs
 9ab883311d7f3e9351876c22724939a8c1a5f6a2b3a65cd8afaf5902a4ff2919  csharp/linux-amd64/demo/src/sqlite3cs/demo/package_info.cs
 a68bb9108cceaed8bd901d36141342d036c22eb5211351add43cb7db240cfd2f  csharp/linux-amd64/demo/src/sqlite3cs/demo/package_init.cs
-7af9e2047fd33e8f9870a2cc2f84e148554a1d6589a63dd45b9ccf27c793a4c5  csharp/linux-amd64/demo/src/sqlite3cs/demo/sqlite3cs.demo.csproj
+ce47ee13700bb24f592782c42b5b3f4627a19f96186396d95a9eb5e6aaf77ca8  csharp/linux-amd64/demo/src/sqlite3cs/demo/sqlite3cs.demo.csproj
 1066cbc796241645328ab584a2aea242c5fecf307639ab0596e76e8046a9e32c  csharp/linux-amd64/demo/src/sqlite3cs/demo/sqlite3cs.demo.slnx
