@@ -41,7 +41,7 @@ Performance parity is not a _current_ goal of go2cs, nor of this proof (see the
 [FAQ](https://go2cs.net/FAQ.html#is-converted-code-slower-than-go)). go2cs brings Go code to .NET with behavioral
 parity first, while keeping the converted code close to the Go it came from; performance passes come later. Expect
 the converted go-sqlite3 code to run slower in .NET than the native Go build. Measured times, and where the time goes,
-will be added in PERFORMANCE.md after the 1.26.12.1 release.
+are in [PERFORMANCE.md](PERFORMANCE.md).
 
 ## What is converted
 
