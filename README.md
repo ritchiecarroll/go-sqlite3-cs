@@ -1,7 +1,7 @@
 # go-sqlite3-cs
 
 [![converted by go2cs](https://cdn.jsdelivr.net/gh/ritchiecarroll/go2cs@master/docs/images/go2cs-badge.svg)](https://go2cs.net) [![Tests](https://img.shields.io/badge/Tests-110_of_110_match-brightgreen?logo=go)](TESTS.md) [![C# Source](https://img.shields.io/badge/C%23_Source-@master-512BD4?logo=dotnet)](https://github.com/ritchiecarroll/go-sqlite3-cs)
-[![Go module](https://img.shields.io/badge/Go_module-@v1.14.53-00ADD8?logo=go)](https://pkg.go.dev/github.com/mattn/go-sqlite3@v1.14.53) [![go2cs](https://img.shields.io/badge/go2cs-@1.26.12.1-512BD4?logo=dotnet)](https://github.com/ritchiecarroll/go2cs/tree/nuget-1.26.12.1)
+[![Go module](https://img.shields.io/badge/Go_module-@v1.14.53-00ADD8?logo=go)](https://pkg.go.dev/github.com/mattn/go-sqlite3@v1.14.53) [![go2cs](https://img.shields.io/badge/go2cs-@1.26.12.3-512BD4?logo=dotnet)](https://github.com/ritchiecarroll/go2cs/tree/nuget-1.26.12.3)
 
 [github.com/mattn/go-sqlite3](https://pkg.go.dev/github.com/mattn/go-sqlite3), the cgo SQLite driver for Go's
 `database/sql`, converted to C# by [go2cs](https://github.com/ritchiecarroll/go2cs), and run against its own tests.
@@ -38,7 +38,7 @@ dotnet build csharp/linux-amd64/demo/src/sqlite3cs/demo/sqlite3cs.demo.csproj -c
 dotnet csharp/linux-amd64/demo/.artifacts/bin/<...>/Release/net10.0/demo.dll
 ```
 
-It prints (run on linux/amd64 on 2026-12-27; the build took 7 seconds on 4 cores):
+It prints (run on linux/amd64 on 2027-01-01; the build took 5 seconds on 4 cores):
 
 ```text
 sqlite 3.54.1
@@ -58,7 +58,7 @@ The status below is measured, and it changes as the work moves. It is stated as 
 | The demo and the 100,000-row workload, converted | output **byte-identical** to native Go | the workload's output **equals** native Go | not measured |
 | [go-sqlite3's own tests, converted](TESTS.md) | **match native** `go test`: 110 of 110 | **match native** `go test`: 110 of 110 | **match native** `go test`: 101 of 101, on arm64 and amd64 |
 
-The linux/amd64 readings were measured on 2026-12-26 with go2cs 1.26.12.1, Go 1.26.12, the .NET 10 SDK and
+The linux/amd64 readings were measured on 2027-01-01 with go2cs 1.26.12.3, Go 1.26.12, the .NET 10 SDK and
 github.com/mattn/go-sqlite3 v1.14.53. The windows/amd64 readings were measured at go2cs commit `6ff6fd60b1` and the
 darwin readings on an earlier go2cs commit, both before the release.
 
@@ -72,7 +72,7 @@ is therefore SQLite's own, compiled from the source go-sqlite3 ships.
 | | |
 |:--|:--|
 | Go module | `github.com/mattn/go-sqlite3` v1.14.53, with SQLite 3.54.1 |
-| go2cs | 1.26.12.1 |
+| go2cs | 1.26.12.3 |
 | Go standard library | Go 1.26.12 |
 
 ## Differences and limits
@@ -100,7 +100,7 @@ The Go standard library is not converted here: go2cs ships it already converted.
 
 ## Convert it yourself
 
-Requirements: Go 1.26.12, the .NET 10 SDK, a C compiler (`go env CC`), and the go2cs tool 1.26.12.1 (`dotnet tool
+Requirements: Go 1.26.12, the .NET 10 SDK, a C compiler (`go env CC`), and the go2cs tool 1.26.12.3 (`dotnet tool
 install -g go2cs`). Earlier go2cs releases do not convert this package.
 
 The demo opens an in-memory database through `database/sql`, creates a table, inserts three rows and queries them. It
@@ -137,8 +137,8 @@ Every file's SHA-256 is in [csharp/MANIFEST.sha256](csharp/MANIFEST.sha256); che
 
 ## Provenance
 
-- **Converted:** with `go2cs -cgo -recurse=nuget`, go2cs 1.26.12.1.
-- **Built:** against go.* `1.26.12.1` with the .NET 10 SDK and gcc.
+- **Converted:** with `go2cs -cgo -recurse=nuget`, go2cs 1.26.12.3.
+- **Built:** against go.* `1.26.12.3` with the .NET 10 SDK and gcc.
 - **Compared:** against go1.26.12 building the same Go sources, unmodified.
 
 ## License and thanks

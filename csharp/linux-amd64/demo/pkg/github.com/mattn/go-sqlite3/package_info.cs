@@ -306,7 +306,7 @@ partial class sqlite3ᴛSQLiteResult {
 }
 partial class sqlite3ᴛSQLiteRows {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Close(this ж<SQLiteRows> Ꮡrc) => sqlite3_package.Close⁔(Ꮡrc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void stopWatchingCancellation(this ref SQLiteRows rc) => sqlite3_package.stopWatchingCancellation⁔(ref rc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void stopWatchingCancellation(this ref SQLiteRows rc) => sqlite3_package.stopWatchingCancellation⁔(ref rc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void startStepping(this ж<SQLiteRows> Ꮡrc) => sqlite3_package.startStepping⁔(Ꮡrc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void finishStepping(this ж<SQLiteRows> Ꮡrc) => sqlite3_package.finishStepping⁔(Ꮡrc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> Columns(this ж<SQLiteRows> Ꮡrc) => sqlite3_package.Columns⁔(Ꮡrc);
@@ -331,7 +331,7 @@ partial class sqlite3ᴛSQLiteStmt {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Rows, error) query(this ж<SQLiteStmt> Ꮡs, context.Context ctx, slice<driver.NamedValue> args) => sqlite3_package.query⁔(Ꮡs, ctx, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool marshalFusedArgs(this ж<SQLiteStmt> Ꮡs, slice<driver.NamedValue> args, slice<Cꓸsqlite3_go_col> cargs) => sqlite3_package.marshalFusedArgs⁔(Ꮡs, args, cargs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (driver.Result, error) Exec(this ж<SQLiteStmt> Ꮡs, slice<driverꓸValue> args) => sqlite3_package.Exec⁔(Ꮡs, args);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Result, error) exec(this ж<SQLiteStmt> Ꮡs, context.Context ctx, slice<driver.NamedValue> args) => sqlite3_package.exec⁔(Ꮡs, ctx, args);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (driver.Result, error) exec(this ж<SQLiteStmt> Ꮡs, context.Context ctx, slice<driver.NamedValue> args) => sqlite3_package.exec⁔(Ꮡs, ctx, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (driver.Result, error) execSync(this ж<SQLiteStmt> Ꮡs, slice<driver.NamedValue> args) => sqlite3_package.execSync⁔(Ꮡs, args);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Readonly(this ж<SQLiteStmt> Ꮡs) => sqlite3_package.Readonly⁔(Ꮡs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool cacheMetadata(this ref SQLiteStmt s) => sqlite3_package.cacheMetadata⁔(ref s);
@@ -350,9 +350,9 @@ partial class sqlite3ᴛaggInfo {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Done(this ж<aggInfo> Ꮡai, ж<Cꓸsqlite3_context> Ꮡctx) => sqlite3_package.Done⁔(Ꮡai, Ꮡctx);
 }
 partial class sqlite3ᴛcallbackArgCast {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (reflect.Value, error) Run(this callbackArgCast c, ж<Cꓸsqlite3_value> Ꮡv) => sqlite3_package.Run⁔(c, Ꮡv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (reflect.Value, error) Run(this callbackArgCast c, ж<Cꓸsqlite3_value> Ꮡv) => sqlite3_package.Run⁔(c, Ꮡv);
 }
 partial class sqlite3ᴛfunctionInfo {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Call(this ref functionInfo fi, ж<Cꓸsqlite3_context> Ꮡctx, slice<ж<Cꓸsqlite3_value>> argv) => sqlite3_package.Call⁔(ref fi, Ꮡctx, argv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Call(this ref functionInfo fi, ж<Cꓸsqlite3_context> Ꮡctx, slice<ж<Cꓸsqlite3_value>> argv) => sqlite3_package.Call⁔(ref fi, Ꮡctx, argv);
 }
 // </MethodForwarders>

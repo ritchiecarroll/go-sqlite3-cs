@@ -238,7 +238,7 @@ internal static callbackArgConverter callbackArgConvert(callbackArgConverter con
         return conv;
     }
     var recvʗ1 = new callbackArgCast(conv, typ);
-    return (ж<Cꓸsqlite3_value> p1) => recvʗ1.Run(p1);
+    return [GoWrapper("callbackArgCast.Run-fm")] (ж<Cꓸsqlite3_value> p1) => recvʗ1.Run(p1);
 }
 
 internal static (callbackArgConverter, error) callbackArg(reflect.Type typ) {
@@ -267,7 +267,7 @@ internal static (callbackArgConverter, error) callbackArg(reflect.Type typ) {
     case var ᴛ when ᴛ == reflect.Int8 || ᴛ == reflect.Int16 || ᴛ == reflect.Int32 || ᴛ == reflect.Uint8 || ᴛ == reflect.Uint16 || ᴛ == reflect.Uint32 || ᴛ == reflect.Uint64 || ᴛ == reflect.Int || ᴛ == reflect.Uint: {
         var c = new callbackArgCast(new callbackArgConverter(callbackArgInt64), typ);
         var cʗ1 = c;
-        return ((ж<Cꓸsqlite3_value> p1) => cʗ1.Run(p1), default);
+        return ([GoWrapper("callbackArgCast.Run-fm")] (ж<Cꓸsqlite3_value> p1) => cʗ1.Run(p1), default);
     }
     case var ᴛ when ᴛ == reflect.Float64: {
         return (callbackArgConvert(new callbackArgConverter(callbackArgFloat64), typ, reflect.TypeOf((float64)0D)), default);
@@ -275,7 +275,7 @@ internal static (callbackArgConverter, error) callbackArg(reflect.Type typ) {
     case var ᴛ when ᴛ == reflect.Float32: {
         var c = new callbackArgCast(new callbackArgConverter(callbackArgFloat64), typ);
         var cʗ2 = c;
-        return ((ж<Cꓸsqlite3_value> p1) => cʗ2.Run(p1), default);
+        return ([GoWrapper("callbackArgCast.Run-fm")] (ж<Cꓸsqlite3_value> p1) => cʗ2.Run(p1), default);
     }
     default: {
         return (default, fmt.Errorf("don't know how to convert to %s"u8, typ));
